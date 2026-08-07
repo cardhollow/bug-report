@@ -1,8 +1,7 @@
 name: Bug / Feature Report
 description: Report a bug or request a new feature.
 title: "[REPORT] "
-labels:
-  - report
+
 body:
 
   - type: input
@@ -12,7 +11,7 @@ body:
       description: What application is this report about?
       placeholder: "Example: Data Structures"
     validations:
-      required: true
+      required: false
 
   - type: input
     id: application-url
@@ -45,14 +44,3 @@ body:
       placeholder: "Describe the bug or feature request..."
     validations:
       required: true
-
-  - type: textarea
-    id: additional-information
-    attributes:
-      label: Additional Information
-      description: |
-        Optional. Add anything else that may help.
-        You can include steps to reproduce, screenshots, error messages, or other useful information.
-      placeholder: "Anything else you'd like to add..."
-    validations:
-      required: false
